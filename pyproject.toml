@@ -50,7 +50,7 @@ dev = [
     "pytest>=8.3.3",
     "pytest-asyncio>=0.23.5",
     "pytest-cov>=6.1.1",
-    "pytest-env>=1.1.5",
+    "pytest-env>=1.6.0",
     "pytest-flakefinder",
     "pytest-httpx>=0.35.0",
     "pytest-report>=0.2.1",
